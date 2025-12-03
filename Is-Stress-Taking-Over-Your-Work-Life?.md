@@ -1,0 +1,2 @@
+What if you could succeed professionally without constant pressure?
+Work challenges can affect performance, relationships, and well-being. Mary helps clients create stronger boundaries, [smarter work strategies](https://mbkcoaching.org/), and balanced priorities. Through coaching, individuals learn how to handle demanding environments with focus and resilience. The goal isn’t to eliminate challenges — it’s to increase the capacity to manage them. With the right support, professional success becomes sustainable rather than overwhelming.
